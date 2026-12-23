@@ -1,0 +1,7 @@
+﻿# One sticker per line:   file | English name | Chinese name | price | size in mm
+# 每行一张贴纸：  文件名 | 英文名 | 中文名 | 价格 | 大小（毫米）
+# How it works / 说明:  HOW_TO_ADD_STICKERS.txt
+
+placeholder-1.png | Placeholder circle | 占位圆形 | 10 | 4
+placeholder-2.png | Placeholder square | 占位方形 | 10 | 4
+placeholder-3.png | Placeholder triangle | 占位三角 | 10 | 4
