@@ -3,51 +3,58 @@ Written 24 December 2026.
 
 A. REAL RECORDINGS (normal play). Composition and recording are both free.
 
-gymnopedie.m4a
+gymnopedie.a.m4a (opening) and gymnopedie.b.m4a (the rest)
   Piece:      Erik Satie (1866-1925), Gymnopédie No. 1, "Lent et douloureux", piano
   Performer:  Robin Alciatore, for Musopen
   Page:       https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg
   Licence:    Page: {{PD-author|Robin Alciatore}} = released into the public domain. Permission field: "Public domain music from musopen.com ... The music on this site is given a public domain license". Musopen asks as a courtesy to be named: done in the settings of the game.
   Downloaded: 2026-12-24, gymnopedie.ogg, 3696351 bytes, SHA-256 419e37656856224227086df32d6d481a00a738961e08fca9f6147e472beea53e (SHA-1 equal to the one Wikimedia Commons gives)
-  Changed:    silence cut, short fades, mono, loudness set to -23 LUFS, AAC 64 kbit/s
-  This file:  SHA-256 027f0ae5a4203bcbdaf79eb1eb670ddf30d549612a0d40a9ac423413d922c42a
+  Changed:    silence cut, short fades, mono, loudness set to -20 LUFS, highest peaks rounded, cut into two files with 2 s of overlap, AAC 64 kbit/s
+  This file:  a: SHA-256 3283ce45e48ac24bbcb7e91e4920e66b52cf0a0fd6f8e7f1731b7331923442e6
+              b: SHA-256 94ef8a91626b91ffed15ea25e9c07c3ac8f9d9fdfd06a1240fe6b99a0ea7fbf4
 
-aria.m4a
+aria.a.m4a (opening) and aria.b.m4a (the rest)
   Piece:      Johann Sebastian Bach (1685-1750), Goldberg Variations BWV 988, Aria da capo, piano
   Performer:  Kimiko Ishizaka, Open Goldberg Variations project, 28 May 2012
   Page:       https://commons.wikimedia.org/wiki/File:Goldberg_Variations_BWV_988_32_Aria_da_Capo_%C3%A8_Fine.flac
   Licence:    Page: {{cc-zero}} = Creative Commons CC0 1.0, public domain dedication. Source named there: opengoldbergvariations.org.
   Downloaded: 2026-12-24, goldberg.flac, 45794016 bytes, SHA-256 55bd754ae5e0e7e600e8b3c50d20827544c0c73a693f12b6aab4c78acf7f301c (SHA-1 equal to the one Wikimedia Commons gives)
-  Changed:    silence cut, short fades, mono, loudness set to -23 LUFS, AAC 64 kbit/s
-  This file:  SHA-256 f22342269f0fd3589f3c91ff79c1cbab864504fe34ac99ccab74b391933f7f93
+  Changed:    silence cut, short fades, mono, loudness set to -20 LUFS, highest peaks rounded, cut into two files with 2 s of overlap, AAC 64 kbit/s
+  This file:  a: SHA-256 ebef14bf59793f1e71a484eeddcd0a9bc687b4c2d292007baddc0f2e4ee9d469
+              b: SHA-256 07090ef451d1be8ee8e3aaf7bba039fdb1ad6f98e34eba0bde62b3baf5f772f7
 
-prelude.m4a
+prelude.a.m4a (opening) and prelude.b.m4a (the rest)
   Piece:      Johann Sebastian Bach, The Well-Tempered Clavier, Book 1, Prelude No. 1 in C major BWV 846, piano
   Performer:  Kimiko Ishizaka, Open Well-Tempered Clavier, 19 March 2015
   Page:       https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier,_Book_1_-_01_Prelude_No._1_in_C_major,_BWV_846.ogg
   Licence:    Page: {{cc-zero}} = Creative Commons CC0 1.0, public domain dedication. Source named there: welltemperedclavier.org.
   Downloaded: 2026-12-24, prelude.ogg, 3574637 bytes, SHA-256 abce13d492fbc909db3a00b27c66774220441bb31903f93cf2aef2d4084d93d2 (SHA-1 equal to the one Wikimedia Commons gives)
-  Changed:    silence cut, short fades, mono, loudness set to -23 LUFS, AAC 64 kbit/s
-  This file:  SHA-256 29377f5161b8203cc75ebfe139656f641dda0cd67bd11b3232d5a88f55cd1dd4
+  Changed:    silence cut, short fades, mono, loudness set to -20 LUFS, highest peaks rounded, cut into two files with 2 s of overlap, AAC 64 kbit/s
+  This file:  a: SHA-256 53e0f907181900951eb0a928fba5023f3015d07323b83dd3634a82353802aa60
+              b: SHA-256 b6f53358d248a235ea867049f884c37884b07d90b4049fbcb41791c96cc9c8cd
 
 B. PLAYED BY OUR OWN SCRIPT (Christmas). Old tunes in old settings from the Open Hymnal Project (openhymnal.org, file OpenHymnal2026.11.abc, downloaded 2026-12-24,
    2306728 bytes, SHA-256 8f7c57d667b4b387ac3f1c06d4c5057f618f6e360780a8a4372fdfe1888c326b). Each score says: "copyright: public domain". Arrangement, instruments (harp, music box, celesta, strings) and sound are computed by audio_src/carols.py; no samples or recordings of others.
 
-silent.m4a
+silent.a.m4a (opening) and silent.b.m4a (the rest)
   Silent Night: Franz Xaver Gruber, 1818. Setting "Concordia Kinderchöre", 1908
-  This file:  SHA-256 8a9f70e3f077bf5f5f4d28b6005fe1f0b8617f598bcf8287370c2807d373bec1
+  This file:  a: SHA-256 18c3fcb6f5f0a23c8ddd52fac687c4a9c8e1a50ac9e25edbff8cbfef014e73f4
+              b: SHA-256 30a2724ff93cca6905670f312f6d3f8bf9e7fc9587d2972e2bd713c8ef8f714c
 
-child.m4a
+child.a.m4a (opening) and child.b.m4a (the rest)
   What Child Is This (Greensleeves): English, 16th century. Setting "The Sunday School Hymnal and Service Book", 1871
-  This file:  SHA-256 7ce992703c3f4a0d00f62e83336faf9d88b485bf8c3fcc73336749eec70dd6f2
+  This file:  a: SHA-256 701940b07ca68ea3ea12606af1ddd11a5353f6cec72387277c4b79f309f2bcc3
+              b: SHA-256 6ae87c0597e0e04d0949d6476eb21f86f85368e8a1b9126e3889581b9f8037bb
 
-noel.m4a
+noel.a.m4a (opening) and noel.b.m4a (the rest)
   The First Noel: traditional English. Setting "The Methodist Sunday School Hymnal", 1911
-  This file:  SHA-256 c83f4780ed0a9e27c6add7cd553bf6f71b9a7c12e90d01688f277fa85a568854
+  This file:  a: SHA-256 a5c84977e8664266cae0df5cb4bb6b42102cd3b967d5aef01178fa90098e5b5f
+              b: SHA-256 09a625c98802429937b9cffbf6e40675bce20a435f771da7526fa171f1d3b53e
 
-rose.m4a
+rose.a.m4a (opening) and rose.b.m4a (the rest)
   Lo, How a Rose E'er Blooming (Es ist ein Ros entsprungen): Cologne 1599. Setting Michael Praetorius, 1609
-  This file:  SHA-256 f5929b2117a3357465cae8fde8a96bd6d914d07661785fb0b0d352d2d4089e79
+  This file:  a: SHA-256 e92225adf781442a2cb87348d8d58c8083b163e380dc09a22d744e96e6702961
+              b: SHA-256 6186f670a021fab1d3722ee38fcfdd8be0f22b16602e421516930c6611ad0a0d
 
 C. SOUND EFFECTS: fx.mp3. All computed from noise and sine waves by audio_src/fx.py, no samples of others.
   This file:  SHA-256 15bd9d37939328f0dee57c27461a182fead6cad36109dc8f9429f02e6bbd3bf6
