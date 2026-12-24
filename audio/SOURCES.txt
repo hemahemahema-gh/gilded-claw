@@ -33,30 +33,41 @@ prelude.a.m4a (opening) and prelude.b.m4a (the rest)
   This file:  a: SHA-256 53e0f907181900951eb0a928fba5023f3015d07323b83dd3634a82353802aa60
               b: SHA-256 b6f53358d248a235ea867049f884c37884b07d90b4049fbcb41791c96cc9c8cd
 
-B. PLAYED BY OUR OWN SCRIPT (Christmas). Old tunes in old settings from the Open Hymnal Project (openhymnal.org, file OpenHymnal2026.11.abc, downloaded 2026-12-24,
-   2306728 bytes, SHA-256 8f7c57d667b4b387ac3f1c06d4c5057f618f6e360780a8a4372fdfe1888c326b). Each score says: "copyright: public domain". Arrangement, instruments (harp, music box, celesta, strings) and sound are computed by audio_src/carols.py; no samples or recordings of others.
+B. PLAYED BY OUR OWN SCRIPT (Christmas). Old tunes; arrangement, instruments (music box, celesta, harp, plucked and bowed strings, sleigh bells) and sound are computed by audio_src/carols.py and jolly.py. No samples or recordings of others.
+   Scores with four voices: Open Hymnal Project, openhymnal.org, OpenHymnal2026.11.abc, downloaded 2026-12-24, SHA-256 8f7c57d667b4b387ac3f1c06d4c5057f618f6e360780a8a4372fdfe1888c326b. Each score used says "copyright: public domain".
+   Plain tunes with chord letters: ABC collection of John Chambers, trillian.mit.edu/~jc/music/abc, downloaded 2026-12-24. Only the old melody was taken and compared note by note, no arrangement.
+
+jingle.a.m4a (opening) and jingle.b.m4a (the rest)
+  Jingle Bells: James Lord Pierpont (1822-1893), published 1857; refrain in the form sung since the 19th century. Tune: Intl/JingleBells.abc, SHA-256 e19ab79c70e2d638977ee583b5ace55157d41b8cc11a722d6c9519396d16b6cc
+  This file:  a: SHA-256 e490bad5e8ce8f3ba6173738817cda441801b8542ba52c7fd4976fcb4294a2e0
+              b: SHA-256 c2dcd7a7eaffd63cc44e8b64d7725241a883ae87e33dac26a318870a68bea35f
+
+deck.a.m4a (opening) and deck.b.m4a (the rest)
+  Deck the Halls: Welsh, "Nos Galan", printed 1794. Tune: mirror/mindspring.com/~thornton.rose/DeckTheHalls.abc, SHA-256 876afec0615d152a9ee8d6861d9420c28bfc2a7462fd23f827c59ac32152fa80
+  This file:  a: SHA-256 27b3b865435f38d0951bfcd1d5a22aed325af2cf121aa88f2ff1f6aa1c8b33f1
+              b: SHA-256 c7a292146344bcbdabdfd49f59db881e3205348fa7cde483b8b15906b7c40034
+
+wish.a.m4a (opening) and wish.b.m4a (the rest)
+  We Wish You a Merry Christmas: traditional, West Country of England. Tune: mirror/mindspring.com/~thornton.rose/WeWishYouAMerryChristmas.abc, SHA-256 c548a063ef22756aec28fb50baad9b0d3443b1311bbe9ed1e7ecc9103bb3ed30. Not used: the choral arrangement of Arthur Warrell, 1935; chords and setting here are our own
+  This file:  a: SHA-256 e4e2b483fb0ef848beb03e5b9c8777013ba36773b0cecac988910fc74c3eba3c
+              b: SHA-256 b961e6f21361bf77d6c7cb280fc6e051d73762ecf1bd27460019cd77a4eea516
+
+joy.a.m4a (opening) and joy.b.m4a (the rest)
+  Joy to the World ("Antioch"): Lowell Mason, 1836/1839. Setting from the Open Hymnal
+  This file:  a: SHA-256 649183d4a4566e0039ae45779a0a847dfaf845817f9673738f6c559eeae71cf3
+              b: SHA-256 07bf853852b8beb68d9aeb506bd53a4d7d1c3abb7582e125f5ecb5091cd6a1cc
 
 silent.a.m4a (opening) and silent.b.m4a (the rest)
-  Silent Night: Franz Xaver Gruber, 1818. Setting "Concordia Kinderchöre", 1908
+  Silent Night: Franz Xaver Gruber, 1818. Setting "Concordia Kinderchöre", 1908, Open Hymnal
   This file:  a: SHA-256 18c3fcb6f5f0a23c8ddd52fac687c4a9c8e1a50ac9e25edbff8cbfef014e73f4
               b: SHA-256 30a2724ff93cca6905670f312f6d3f8bf9e7fc9587d2972e2bd713c8ef8f714c
 
-child.a.m4a (opening) and child.b.m4a (the rest)
-  What Child Is This (Greensleeves): English, 16th century. Setting "The Sunday School Hymnal and Service Book", 1871
-  This file:  a: SHA-256 701940b07ca68ea3ea12606af1ddd11a5353f6cec72387277c4b79f309f2bcc3
-              b: SHA-256 6ae87c0597e0e04d0949d6476eb21f86f85368e8a1b9126e3889581b9f8037bb
-
 noel.a.m4a (opening) and noel.b.m4a (the rest)
-  The First Noel: traditional English. Setting "The Methodist Sunday School Hymnal", 1911
+  The First Noel: traditional English. Setting "The Methodist Sunday School Hymnal", 1911, Open Hymnal
   This file:  a: SHA-256 a5c84977e8664266cae0df5cb4bb6b42102cd3b967d5aef01178fa90098e5b5f
               b: SHA-256 09a625c98802429937b9cffbf6e40675bce20a435f771da7526fa171f1d3b53e
-
-rose.a.m4a (opening) and rose.b.m4a (the rest)
-  Lo, How a Rose E'er Blooming (Es ist ein Ros entsprungen): Cologne 1599. Setting Michael Praetorius, 1609
-  This file:  a: SHA-256 e92225adf781442a2cb87348d8d58c8083b163e380dc09a22d744e96e6702961
-              b: SHA-256 6186f670a021fab1d3722ee38fcfdd8be0f22b16602e421516930c6611ad0a0d
 
 C. SOUND EFFECTS: fx.mp3. All computed from noise and sine waves by audio_src/fx.py, no samples of others.
   This file:  SHA-256 15bd9d37939328f0dee57c27461a182fead6cad36109dc8f9429f02e6bbd3bf6
 
-To make them again: python audio_src/fx.py, carols.py, master.py (needs numpy, scipy, ffmpeg).
+To make them again: python audio_src/fx.py, carols.py, jolly.py, master.py, sources.py (needs numpy, scipy, ffmpeg).
